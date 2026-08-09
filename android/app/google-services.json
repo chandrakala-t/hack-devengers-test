@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495156003378",
+    "project_id": "flowerloop-5f9b7",
+    "storage_bucket": "flowerloop-5f9b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495156003378:android:2552ecc969a80d9bad322b",
+        "android_client_info": {
+          "package_name": "com.example.hack_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3nvZ05QjWrrbkPVzB1S4i5SlAq3N7wio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
